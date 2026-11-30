@@ -1,6 +1,6 @@
 cask "rvw" do
-  version "2.2.1"
-  sha256 "3632dfe997937236a24520cb9b869164debbab1290c6e5affd2e52d5ac4d13d6"
+  version "3.0.0"
+  sha256 "606f74b91e04819f3f47642d051f5868cb4cd50a39b17db8da9a868da0e8add7"
 
   url "https://github.com/HayesBarber/rvw/releases/download/v#{version}/Rvw-#{version}.zip"
   name "Rvw"
